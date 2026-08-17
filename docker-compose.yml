@@ -2,7 +2,6 @@ services:
   go-api:
     build:
       context: ./api-go
-    container_name: go-api
     ports:
       - "3000:3000"
     environment:
@@ -13,6 +12,5 @@ services:
   node-api:
     build:
       context: ./api-node
-    container_name: node-api
     ports:
       - "3001:3001"
