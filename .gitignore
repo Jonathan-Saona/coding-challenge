@@ -1,0 +1,27 @@
+# Node.js
+api-node/node_modules/
+api-node/npm-debug.log*
+api-node/.env
+
+# Environment variables
+.env
+.env.*
+
+# Go
+api-go/*.exe
+api-go/server
+api-go/bin/
+
+# Docker
+docker-compose.override.yml
+
+# IDE / Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
